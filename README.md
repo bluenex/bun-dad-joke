@@ -1,4 +1,8 @@
-# bun-react-tailwind-template
+# Bun Dad Joke
+
+A simple dad joke app built with Bun, React, Tailwind CSS, and Cloudflare Pages. Features joke sharing with URL parameters and fetches jokes from icanhazdadjoke.com API.
+
+## Quick Start
 
 To install dependencies:
 
@@ -6,16 +10,16 @@ To install dependencies:
 bun install
 ```
 
-To start a development server:
+To build and run local preview using wrangler:
 
 ```bash
-bun dev
+bun run preview
 ```
 
-To run for production:
+This will build the project and start a local Cloudflare Pages development server.
 
-```bash
-bun start
-```
+## Deployment
+
+Deploy to Cloudflare Pages by connecting your repository. The app will automatically work with Cloudflare Pages in production.
 
 This project was created using `bun init` in bun v1.2.21. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
